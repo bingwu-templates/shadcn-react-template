@@ -2,3 +2,6 @@ allowBuilds:
   esbuild: true
   node-pty: true
   simple-git-hooks: true
+permissions:
+  '@tanstack/router-plugin':
+    skills: true
